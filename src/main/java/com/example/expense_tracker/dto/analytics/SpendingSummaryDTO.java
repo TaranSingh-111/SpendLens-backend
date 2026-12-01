@@ -5,7 +5,7 @@ import java.math.BigDecimal;
 public record SpendingSummaryDTO(
         BigDecimal totalSpent,
         BigDecimal dailyAverage,
-        long TransactionCount,
+        long transactionCount,
         BigDecimal previousPeriodSpent,
         BigDecimal percentageChange
 ) {
